@@ -17,6 +17,11 @@
 - **모델:** 1 길이와 3 뿌리 분할에 쓰고, 2 엽면적은 색으로 잎을 분리합니다.
 - **계산:** 길이 · 엽면적은 OpenCV · NumPy(프로그램 내부), 총근장 · 투영면적은 RhizoVision Explorer(외부 프로그램).
 
+
+## 테스트용 사진
+- [test1.jpg](samples/test1.jpg?raw=true): 포기 사진 (1 길이 · 3 뿌리 분할용)
+- [test2.jpg](samples/test2.jpg?raw=true): 잎 사진 (2 엽면적용)
+  
 ## 화면
 ### 메인
 ![메인 화면](docs/images/01_main.png)
