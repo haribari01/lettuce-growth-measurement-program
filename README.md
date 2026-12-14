@@ -53,3 +53,11 @@ RhizoVision Explorer 로 총근장 · 투영면적을 분석하고, 영역을 �
 
 ## 함께 들어 있는 프로그램
 - RhizoVision Explorer 2.0.3 (GPL-3.0) — Seethepalli A, Dhakal K, Griffiths M, Guo H, Freschet GT, York LM (2021) RhizoVision Explorer: open-source software for root image analysis and measurement standardization. *AoB PLANTS* 13(6): plab056. doi:10.1093/aobpla/plab056
+
+## 라이선스
+- 이 프로그램은 AGPL-3.0으로 공개합니다(저장소의 LICENSE 파일).
+- 소스 코드: [Release](https://github.com/haribari01/lettuce-growth-measurement-program/releases/tag/v1.1.0)의 LettuceApp_v1.1.0.zip 안 `app` 폴더
+- 모델: `app/models/r2.pt`. Ultralytics YOLO26(AGPL-3.0)으로 학습했습니다.
+- 학습 노트북: [train_r2.ipynb](train_r2.ipynb) (Google Colab, T4 GPU)
+- RhizoVision Explorer 2.0.3(GPL-3.0)은 수정 없이 함께 배포합니다.
+- 구성 요소별 라이선스는 배포 파일의 `THIRD_PARTY_LICENSES.txt`에 있습니다.
