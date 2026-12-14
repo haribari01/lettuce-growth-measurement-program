@@ -19,8 +19,9 @@
 
 
 ## 테스트용 사진
-- [test1.jpg](samples/test1.jpg?raw=true): 포기 사진 (1 길이 · 3 뿌리 분할용)
-- [test2.jpg](samples/test2.jpg?raw=true): 잎 사진 (2 엽면적용)
+`samples` 폴더에 있습니다.
+- `samples/test1.jpg`: 포기 사진 (1 길이 · 3 뿌리 분할용)
+- `samples/test2.jpg`: 잎 사진 (2 엽면적용)
   
 ## 화면
 ### 메인
