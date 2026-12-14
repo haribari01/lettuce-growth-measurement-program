@@ -13,24 +13,7 @@
 필요 사양: Windows 64비트 · 그래픽카드 필요 없음(CPU 로 계산) · 인터넷 필요 없음 / 자료 저장 위치: `C:\LettuceProjects`
 
 ## 흐름
-```mermaid
-flowchart LR
-    T["모델 학습<br/>YOLO26m-seg"]
-    subgraph P["프로그램 (LettuceApp)"]
-        L["1 길이<br/>자동 측정 → 화면에서 수정"]
-        A["2 엽면적<br/>자동 측정 → 화면에서 수정"]
-        R["3 뿌리 분할<br/>자동 분할 → 화면에서 수정"]
-        V["RhizoVision Explorer<br/>분석"]
-        C["결과 변환<br/>px → cm, cm²"]
-    end
-    X["엑셀 다운로드<br/>통합 엑셀 · 잔류 분석 엑셀"]
-    T --> L ----> X
-    T ~~~ A ----> X
-    T --> R --> V --> C --> X
-    classDef box fill:#EEF3FB,stroke:#C5D4EC,color:#1E2A23
-    class T,L,A,R,V,C,X box
-    style P fill:#FAFBFD,stroke:#C5D4EC,stroke-dasharray:5 4,color:#1E2A23
-```
+![프로그램 흐름](docs/images/00_flow.png)
 학습한 모델은 1 길이와 3 뿌리 분할에 쓰고, 2 엽면적은 색으로 잎을 분리합니다.
 
 ## 화면
