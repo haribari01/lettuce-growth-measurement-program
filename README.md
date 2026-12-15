@@ -3,7 +3,7 @@
 상추 사진을 올리면 모델이 지상부와 뿌리를 자동으로 나누고, 사진 속 자를 읽어 길이 · 엽면적을 잽니다.
 자동 결과는 사람이 화면에서 확인하고 직접 고칠 수 있습니다. 뿌리 그림은 RhizoVision Explorer 로 분석해 결과까지 엑셀로 받습니다.
 
-**최신 버전 v1.1.0** — Releases 에서 `LettuceApp_v1.1.0.zip` 을 받으세요.
+**최신 버전 v1.1.0** — [Release](https://github.com/haribari01/lettuce-growth-measurement-program/releases/tag/v1.1.0) 에서 `LettuceApp_v1.1.0.zip` 을 받으세요.
 
 ## 실행
 1. zip 을 내 PC 폴더에 받아 **모두 압축 풀기**
